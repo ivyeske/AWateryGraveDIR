@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://d1qgtip70g4aq" path="res://env/MainMenu/MainMenu_SP2_S.png" id="8_bky6r"]
 [ext_resource type="Texture2D" uid="uid://ilpjrmq7vasg" path="res://env/MainMenu/AWGLogoDropshadow.png" id="11_2nypq"]
 [ext_resource type="PackedScene" uid="uid://dq25ybncxdjor" path="res://scenes/MenuButton.tscn" id="11_l4mxc"]
+[ext_resource type="Texture2D" uid="uid://bjuiepc4pt85d" path="res://env/MainMenu/Bubbles.png" id="12_5faoh"]
 [ext_resource type="Shader" uid="uid://b5cykaog8tc3g" path="res://shaders/Vignette.gdshader" id="13_l4mxc"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1n6yq"]
@@ -95,6 +96,31 @@ shader_parameter/blend_amount = 1.0
 font = ExtResource("3_2wh52")
 font_size = 26
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_bbhbs"]
+blend_mode = 1
+light_mode = 1
+particles_animation = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = true
+
+[sub_resource type="Curve" id="Curve_rpviy"]
+_limits = [0.13265991, 102.94, -132.2175, 436.57947]
+_data = [Vector2(-132.2175, 2.7914734), 0.0, 0.012802061, 0, 0, Vector2(157.79414, 2.7914734), 0.054764193, 0.054764193, 0, 0, Vector2(436.57947, 102.340004), 0.3570795, 0.0, 1, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_uyuki"]
+offsets = PackedFloat32Array(0.17266187, 0.34532374, 0.8021583)
+colors = PackedColorArray(0.12225223, 0.12225223, 0.12225223, 1, 1, 1, 1, 1, 0.056277037, 0.056277037, 0.056277037, 1)
+
+[sub_resource type="Gradient" id="Gradient_4xpmm"]
+colors = PackedColorArray(0.49159652, 0.745633, 0.81775904, 1, 0.69900227, 0.7740345, 0.87800175, 1)
+
+[sub_resource type="Curve" id="Curve_5faoh"]
+_limits = [-1.0, 1.0, 0.0, 1.0]
+_data = [Vector2(0.023809522, -0.033707857), 0.0, 0.0, 0, 0, Vector2(0.58928573, 0.10112357), 0.0, 0.0, 0, 0, Vector2(0.9821428, -0.2134831), 0.0, 0.0, 0, 0]
+point_count = 3
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_bbhbs"]
 shader = ExtResource("13_l4mxc")
 shader_parameter/vignette_colour = Color(0, 0, 0, 1)
@@ -107,13 +133,13 @@ shader_parameter/gradient_sharpness = 0.0
 [node name="MainMenu" type="Node2D" unique_id=655593099]
 
 [node name="AwgLogoMockup" type="Sprite2D" parent="." unique_id=2145190630]
-z_index = 3
+z_index = 5
 position = Vector2(960, 214.5)
 scale = Vector2(0.08121086, 0.08121086)
 texture = ExtResource("1_2wh52")
 
 [node name="WitHourMockup" type="Sprite2D" parent="." unique_id=925224221]
-z_index = 3
+z_index = 5
 position = Vector2(160.46509, 959.99994)
 scale = Vector2(0.10321102, 0.103211045)
 texture = ExtResource("2_ow34m")
@@ -128,12 +154,12 @@ position = Vector2(456, 661)
 texture = ExtResource("5_mipys")
 
 [node name="MainMenuSp3" type="Sprite2D" parent="." unique_id=1762847751]
-z_index = 2
+z_index = 4
 position = Vector2(1414, 790)
 texture = ExtResource("7_2nypq")
 
 [node name="Scarf" type="AnimatedSprite2D" parent="." unique_id=836881319]
-z_index = 1
+z_index = 3
 position = Vector2(1566, 686)
 sprite_frames = SubResource("SpriteFrames_5doc4")
 animation = &"Scarf_Blow"
@@ -142,6 +168,7 @@ frame = 2
 frame_progress = 0.86147404
 
 [node name="AwgLogoDropshadow" type="Sprite2D" parent="." unique_id=2100235742]
+z_index = 4
 position = Vector2(960, 209)
 scale = Vector2(1.2589287, 1.2589285)
 texture = ExtResource("11_2nypq")
@@ -155,8 +182,8 @@ scale = Vector2(1.1581808, 1.2145456)
 texture = ExtResource("7_7la6k")
 
 [node name="BackBufferCopy" type="BackBufferCopy" parent="." unique_id=1916967483]
-position = Vector2(1067, 226.5)
-scale = Vector2(3.6000009, 3.5650003)
+position = Vector2(959.50006, 471.99994)
+scale = Vector2(9.625, 6.02)
 copy_mode = 2
 
 [node name="MainMenuLightRay3" type="Sprite2D" parent="." unique_id=2094949198]
@@ -168,6 +195,7 @@ scale = Vector2(1.1131408, 1.4070089)
 texture = ExtResource("7_7la6k")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=689794370]
+z_index = 5
 offset_right = 1920.0
 offset_bottom = 1080.0
 theme_override_constants/margin_right = 5
@@ -185,10 +213,40 @@ script = ExtResource("4_bky6r")
 metadata/_edit_use_anchors_ = true
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=939716400]
+z_index = 2
+material = SubResource("CanvasItemMaterial_bbhbs")
+position = Vector2(667, 1092)
+amount = 400
+texture = ExtResource("12_5faoh")
+lifetime = 4.97
+preprocess = 10.0
+speed_scale = 0.25
+randomness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(1200, 1)
+gravity = Vector2(0, -120)
+initial_velocity_min = 92.78
+initial_velocity_max = 134.02
+angular_velocity_min = -356.29
+angular_velocity_max = 252.37
+damping_min = 5.155
+damping_max = 14.433
+angle_min = -274.9
+angle_max = 405.8
+scale_amount_min = 0.01
+scale_amount_max = 0.1
+scale_amount_curve = SubResource("Curve_rpviy")
+color = Color(0.45840502, 0.45840508, 0.45840502, 1)
+color_ramp = SubResource("Gradient_uyuki")
+color_initial_ramp = SubResource("Gradient_4xpmm")
+hue_variation_min = -0.45
+hue_variation_max = 1.0
+hue_variation_curve = SubResource("Curve_5faoh")
+anim_speed_max = 3.7
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=679233385]
 process_priority = 2
-z_index = 3
+z_index = 5
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -248,7 +306,7 @@ AnimationTime = 0.3
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=840547239]
 physics_interpolation_mode = 2
-layer = 2
+layer = 4
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=324576353]
 material = SubResource("ShaderMaterial_bbhbs")
