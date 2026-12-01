@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b47h8vq2qj5r3"]
+
+[ext_resource type="Texture2D" uid="uid://dhoiwc4j84g00" path="res://env/Reef/Tile_Reef_Floor_01.png" id="1_arceq"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_arceq"]
+sky_top_color = Color(0, 0, 0, 1)
+sky_horizon_color = Color(0, 0, 0, 1)
+ground_bottom_color = Color(0, 0, 0, 1)
+ground_horizon_color = Color(0, 0, 0, 1)
+energy_multiplier = 0.0
+
+[sub_resource type="Sky" id="Sky_bmko0"]
+sky_material = SubResource("ProceduralSkyMaterial_arceq")
+
+[sub_resource type="Environment" id="Environment_sgv2x"]
+background_mode = 2
+sky = SubResource("Sky_bmko0")
+
+[node name="Reef01" type="Node3D" unique_id=1882414470]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=414296492]
+environment = SubResource("Environment_sgv2x")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=492091033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14130646, 0.3291068)
+texture = ExtResource("1_arceq")
+
+[node name="Sprite3D2" type="Sprite3D" parent="." unique_id=240409688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.754159, -0.14130646, 0.2531712)
+texture = ExtResource("1_arceq")
