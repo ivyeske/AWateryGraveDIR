@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3 uid="uid://buu5sc16b0b2m"]
+
+[ext_resource type="Script" uid="uid://qc4dr75q7nxg" path="res://addons/dialogue_engine/data/ConnectionData.cs" id="1_smipt"]
+[ext_resource type="Script" uid="uid://dbwa6asrrbe6e" path="res://addons/dialogue_engine/data/NodeData.cs" id="2_8apma"]
+[ext_resource type="Script" uid="uid://bk3fky17lb8us" path="res://addons/dialogue_engine/data/DialogueData.cs" id="3_y6slg"]
+
+[sub_resource type="Resource" id="Resource_smipt"]
+script = ExtResource("1_smipt")
+FromNode = "Dialogue_64477"
+ToNode = "Decision_12230"
+FromPort = 0
+ToPort = 0
+
+[sub_resource type="Resource" id="Resource_8apma"]
+script = ExtResource("2_8apma")
+Name = "Dialogue_64477"
+Type = "Dialogue"
+Pos = Vector2(380, 60)
+Parameters = {
+"dialogue_style": "res://dialogue/box_styles/Remora.tres"
+}
+
+[sub_resource type="Resource" id="Resource_y6slg"]
+script = ExtResource("2_8apma")
+Name = "Decision_12230"
+Type = "Decision"
+Pos = Vector2(620, 60)
+Parameters = {
+"outputs": Array[String](["Output 1"])
+}
+
+[resource]
+script = ExtResource("3_y6slg")
+Nodes = Array[ExtResource("2_8apma")]([SubResource("Resource_8apma"), SubResource("Resource_y6slg")])
+Connections = Array[ExtResource("1_smipt")]([SubResource("Resource_smipt")])
+metadata/_custom_type_script = "uid://bk3fky17lb8us"

@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="DialogueBoxStyle" format=3 uid="uid://d3tqm4uwi27qq"]
+
+[ext_resource type="Texture2D" uid="uid://rq0pg4fde2mn" path="res://ui/DialogueBoxes/DialogueBox_Remora.png" id="1_hof45"]
+[ext_resource type="Script" uid="uid://dgcrlb0nk00qk" path="res://addons/dialogue_engine/data/dialogue_box/PortraitVariant.cs" id="1_qlhqv"]
+[ext_resource type="Script" uid="uid://yx1sjna24ae0" path="res://addons/dialogue_engine/data/dialogue_box/DialogueBoxStyle.cs" id="2_atsrb"]
+[ext_resource type="Texture2D" uid="uid://dwyso4jbmtmmt" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Angry_Blink.png" id="3_d5f6e"]
+[ext_resource type="Texture2D" uid="uid://e6s4h58nms0w" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Angry_Idle.png" id="4_mp27y"]
+[ext_resource type="Texture2D" uid="uid://bsa50mejp4pwa" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Angry_Talk.png" id="5_kuqmo"]
+[ext_resource type="Texture2D" uid="uid://cfv0rbm520wan" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Determined_Blink.png" id="6_0lclr"]
+[ext_resource type="Texture2D" uid="uid://c0ijegf8dgl3x" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Determined_Idle.png" id="7_8qerk"]
+[ext_resource type="Texture2D" uid="uid://d2c43jxcc8my7" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Determined_Talk.png" id="8_lsp60"]
+[ext_resource type="Texture2D" uid="uid://dr385d6yydoar" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Scared_Blink.png" id="9_xbu35"]
+[ext_resource type="Texture2D" uid="uid://4kdbfiq5wvh2" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Scared_Idle.png" id="10_yfaih"]
+[ext_resource type="Texture2D" uid="uid://dh2ru1jk4m03f" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Scared_Talk.png" id="11_tx1pl"]
+[ext_resource type="Texture2D" uid="uid://4dsitw8n3w6w" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Smug_Blink.png" id="12_bm12r"]
+[ext_resource type="Texture2D" uid="uid://di5l3ujbr7kg8" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Smug_Idle.png" id="13_33wc6"]
+[ext_resource type="Texture2D" uid="uid://c7n3rn0eaglbi" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Smug_Talk.png" id="14_j5vio"]
+[ext_resource type="Texture2D" uid="uid://cmdthqpb70585" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Standard_Blink.png" id="15_f5xlh"]
+[ext_resource type="Texture2D" uid="uid://c5su4ddcel01m" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Standard_Idle.png" id="16_cr22s"]
+[ext_resource type="Texture2D" uid="uid://dgoo6dks7urfs" path="res://ui/DialogueSprites/Remora/Remora_Dialogue_Standard_Talk.png" id="17_gp8o3"]
+
+[sub_resource type="Resource" id="Resource_rc2hy"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("3_d5f6e")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+Type = 1
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_bcrta"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("4_mp27y")
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_j237c"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("5_kuqmo")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_uoi0s"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("6_0lclr")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+Type = 1
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_07xq4"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("7_8qerk")
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_l2rl5"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("8_lsp60")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_naglq"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("9_xbu35")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+Type = 1
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_qsemm"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("10_yfaih")
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_q7dkj"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("11_tx1pl")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_gyblh"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("12_bm12r")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+Type = 1
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_r2hyu"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("13_33wc6")
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_bnykk"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("14_j5vio")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_ai5px"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("15_f5xlh")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+Type = 1
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_rxtfh"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("16_cr22s")
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[sub_resource type="Resource" id="Resource_smbxt"]
+script = ExtResource("1_qlhqv")
+Portrait = ExtResource("17_gp8o3")
+Animation = true
+FrameSize = Vector2i(250, 250)
+Frames = 3
+metadata/_custom_type_script = "uid://dgcrlb0nk00qk"
+
+[resource]
+script = ExtResource("2_atsrb")
+BoxTexture = ExtResource("1_hof45")
+PortraitPosition = Vector2(100, 114)
+PortraitSize = Vector2i(187, 187)
+Portraits = Dictionary[String, ExtResource("1_qlhqv")]({
+"AngryBlink": SubResource("Resource_rc2hy"),
+"AngryIdle": SubResource("Resource_bcrta"),
+"AngryTalk": SubResource("Resource_j237c"),
+"DeterminedBlink": SubResource("Resource_uoi0s"),
+"DeterminedIdle": SubResource("Resource_07xq4"),
+"DeterminedTalk": SubResource("Resource_l2rl5"),
+"ScaredBlink": SubResource("Resource_naglq"),
+"ScaredIdle": SubResource("Resource_qsemm"),
+"ScaredTalk": SubResource("Resource_q7dkj"),
+"SmugBlink": SubResource("Resource_gyblh"),
+"SmugIdle": SubResource("Resource_r2hyu"),
+"SmugTalk": SubResource("Resource_bnykk"),
+"StandardBlink": SubResource("Resource_ai5px"),
+"StandardIdle": SubResource("Resource_rxtfh"),
+"StandardTalk": SubResource("Resource_smbxt")
+})
+metadata/_custom_type_script = "uid://yx1sjna24ae0"
