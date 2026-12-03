@@ -1,6 +1,12 @@
 [gd_scene format=3 uid="uid://b47h8vq2qj5r3"]
 
 [ext_resource type="Texture2D" uid="uid://dhoiwc4j84g00" path="res://env/Reef/Tile_Reef_Floor_01.png" id="1_arceq"]
+[ext_resource type="Texture2D" uid="uid://c8lsw86ynrld6" path="res://env/Reef/Tile_Reef_Back_01_01.png" id="2_1igki"]
+[ext_resource type="Texture2D" uid="uid://sbtanfx5v47h" path="res://env/Reef/Tile_Reef_Back_01_02.png" id="2_bmko0"]
+[ext_resource type="Texture2D" uid="uid://cabgeyldkquu5" path="res://env/Reef/Tile_Reef_01_PhoneBooth_Standin.png" id="2_npbxw"]
+[ext_resource type="Texture2D" uid="uid://c52ohkbfo80yt" path="res://env/Reef/Tile_Reef_Back_01_04.png" id="3_cflm8"]
+[ext_resource type="Texture2D" uid="uid://y0ukhkpohtim" path="res://env/Reef/Tile_Reef_Back_01_05.png" id="4_npbxw"]
+[ext_resource type="Texture2D" uid="uid://bi2ou70emuyl" path="res://env/Reef/Tile_Reef_Back_01_03.png" id="6_cflm8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_arceq"]
 sky_top_color = Color(0, 0, 0, 1)
@@ -16,15 +22,221 @@ sky_material = SubResource("ProceduralSkyMaterial_arceq")
 background_mode = 2
 sky = SubResource("Sky_bmko0")
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgv2x"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(0, 0, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxehf"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(481, 0, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1igki"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(962, 0, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cflm8"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(1443, 0, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_npbxw"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(0, 438, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p1oor"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(481, 438, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yoe7c"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(962, 438, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1cwrt"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(1443, 438, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r82tj"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(0, 876, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxxq6"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(481, 876, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mogte"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(962, 876, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8d2sk"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(1443, 876, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_038ba"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(0, 1314, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r08sg"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(481, 1314, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgoym"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(962, 1314, 481, 438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aburs"]
+atlas = ExtResource("2_bmko0")
+region = Rect2(1443, 1314, 481, 438)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fk26o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sgv2x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxehf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1igki")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cflm8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_npbxw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p1oor")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yoe7c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1cwrt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r82tj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxxq6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mogte")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8d2sk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_038ba")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r08sg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sgoym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aburs")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_cflm8"]
+dof_blur_far_distance = 4631.1
+dof_blur_far_transition = 1.0
+dof_blur_near_distance = 35.25
+dof_blur_amount = 0.15
+
 [node name="Reef01" type="Node3D" unique_id=1882414470]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=414296492]
 environment = SubResource("Environment_sgv2x")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=492091033]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14130646, 0.3291068)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1553252, -0.36203635)
+shaded = true
+alpha_cut = 1
+alpha_scissor_threshold = 1.0
+texture = ExtResource("1_arceq")
+
+[node name="Sprite3D10" type="Sprite3D" parent="." unique_id=2116079267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.072092295, 2.6476283, -1.5249383)
+alpha_cut = 1
+alpha_scissor_threshold = 1.0
+texture = ExtResource("2_npbxw")
+
+[node name="Sprite3D6" type="Sprite3D" parent="." unique_id=81695234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.7471166, 1.1553252, -0.35798788)
+flip_h = true
+shaded = true
+alpha_cut = 1
+alpha_scissor_threshold = 1.0
+texture = ExtResource("1_arceq")
+
+[node name="Sprite3D7" type="Sprite3D" parent="." unique_id=212230446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8614902, 1.0499845, -0.4187947)
+shaded = true
+alpha_cut = 1
+alpha_scissor_threshold = 1.0
 texture = ExtResource("1_arceq")
 
 [node name="Sprite3D2" type="Sprite3D" parent="." unique_id=240409688]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.754159, -0.14130646, 0.2531712)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6872835, 1.1553252, -0.43392348)
+shaded = true
+alpha_cut = 1
+alpha_scissor_threshold = 0.9
 texture = ExtResource("1_arceq")
+
+[node name="Sprite3D8" type="Sprite3D" parent="." unique_id=672841007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.518413, 1.1553252, -0.6741123)
+shaded = true
+alpha_cut = 1
+texture = ExtResource("1_arceq")
+
+[node name="Sprite3D3" type="Sprite3D" parent="." unique_id=1924257438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28417253, 4.521321, -3.0588536)
+shaded = true
+texture = ExtResource("2_1igki")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="Sprite3D3" unique_id=264761013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3521411, 0.25762272, -1.0606961)
+shaded = true
+sprite_frames = SubResource("SpriteFrames_fk26o")
+autoplay = "default"
+
+[node name="Sprite3D4" type="Sprite3D" parent="." unique_id=462102143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7708626, 6.3893886, 9.38964)
+modulate = Color(6.160736e-06, 0.76549494, 0.7749247, 1)
+pixel_size = 0.005
+texture = ExtResource("3_cflm8")
+
+[node name="Sprite3D5" type="Sprite3D" parent="." unique_id=598829143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.037361, -14.032211, -374.99048)
+modulate = Color(0, 0.66442597, 0.6703053, 1)
+pixel_size = 0.2
+texture = ExtResource("4_npbxw")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1119190479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.291188, 22.045116)
+attributes = SubResource("CameraAttributesPractical_cflm8")
+current = true
+fov = 24.0
+
+[node name="Sprite3D9" type="Sprite3D" parent="." unique_id=1439105625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.1220455, 6.2601924, -1.4945544)
+shaded = true
+texture = ExtResource("6_cflm8")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1803508267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0023214817, 2.5874488, 0.07001841)
+light_energy = 2.94
+light_size = 0.229
+omni_range = 7.0647
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=37786944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.423786, 2.5874488, -2.0836215)
+light_color = Color(1, 1, 0.8392157, 1)
+light_energy = 2.94
+light_size = 0.229
+omni_range = 7.0647
